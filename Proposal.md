@@ -30,4 +30,8 @@ Add final prototype work here
 
 # Team
 
+Add info about team here
+
 # SCORE Analysis
+
+Add score analysis here
