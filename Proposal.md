@@ -5,6 +5,7 @@ Add intro here
 # Domain/Problem Space
 
 Add domain here
+It might be difficult to work on this concept, based on how social media always has negative associations, however... 
 
 # Design Opportunity/Concept
 
