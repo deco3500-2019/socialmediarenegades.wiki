@@ -1,8 +1,12 @@
-# Introduction
+# 1.0 Introduction
 
 Add intro here
 
-# Team
+# 2.0 Team
+
+The _Social Media Renegades_ consists of a team of four members who work together with ease. Overall the team has a strong design background, and therefore will collectively collaborate and brainstorm in regards to design decisions. 
+
+## 2.1 Team Members
 
 **Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. 
 
@@ -12,34 +16,41 @@ Add intro here
 
 **Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design.
 
-# Domain/Problem Space
+# 3.0 Domain/Problem Space
 
 Add domain here.
 It might be difficult to work on this concept, based on how social media always has negative associations, however... 
 
-# Design Opportunity/Concept
+# 4.0 Design Opportunity/Concept
 
 To address our problem space, we are proposing a social media platform that prevents harm to its users' self-esteem. The platform will achieve this by avoiding the harmful elements of current social media platforms, such as negative comments, competition and bullying etc. Furthermore, it will employ a set of guidelines and rules that users are encouraged to follow regarding how to post, comment and use the platform. Ultimately, it will create a friendlier environment for users to conduct online social interactions.
 
 The functionality of the platform will be similar to Instagram in the way that users will be able to share photos and videos, comment on posts and manage a personal profile. However, the platform will enforce rules intended to improve the social media habits and behaviour of users. Users will be encouraged to post better content, and as a result, be exposed to better content. Firstly, it’s necessary to define what ‘better’ content in the context of improving self-esteem. Negative content can be described in many ways as content that invokes low self-worth and stress, and includes posts that invoke personal comparisons, a sense of missing out or envy. But due to the nature of social media, it’s difficult to avoid these feelings. The fact that people tend to post only the highlights of their lives, creates a false online persona that hides the reality of their lives. This fake aspect of Instagram is what our new platform aims to eliminate. However, it’s unrealistic and not the intention to expect users to post about the downsides of their lives. Instead users will be encouraged to post more frequently about the more day to day, similar to how Snapchat operates. These types of posts that reflect the user's real life will be defined as healthy and beneficial posts. The following areas will be explored in consideration of encouraging better user content.
 
-# Plan of Work
-###  Initial Requirements & Design (Week 8)
+# 5.0 Plan of Work
 
-In order to begin the development of the project, further research 
+To ensure the team is on track with the development of the project, a plan outlining tasks and goals to achieve will be listed. 
 
-### Prototype & Evaluation (Week 10)
+## 5.1 Initial Requirements & Design 
 
+(Week 8)
+In order to begin the development of the project, user research needs to be conducted to investigate how the intended user demographic will use the application. 
+
+## 5.2 Prototype & Evaluation 
+
+(Week 10)
 Add prototype and eval here
 
-### Iteration & Evaluation (Week 11 & 12)
+## 5.3 Iteration & Evaluation 
 
+(Week 11 & 12)
 Add iteration and eval here
 
-### Final Prototype (Week 13)
+## 5.4 Final Prototype 
 
+(Week 13)
 Add final prototype work here
 
-# SCORE Analysis
+# 6.0 SCORE Analysis
 
 Add score analysis here
