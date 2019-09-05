@@ -33,7 +33,15 @@ To ensure the team is on track with the development of the project, a plan outli
 
 ## 5.1 Initial Requirements & Design 
 
-In order to begin the development of the project, research needs to be conducted to investigate how the intended user demographic will use the application. The _Social Media Renegades_ will aim to have the majority of research completed by Week 8.
+In order to begin the development of the project, user and design research needs to be conducted to develop an application that successfully focuses on improving user mental health. The _Social Media Renegades_ will aim to have the majority of research completed by Week 8.
+
+### 5.1.1 User Research
+
+Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use. Research regarding users will begin by collecting data from surveys, interviews and diary research. 
+
+### 5.1.2 Design Research
+
+Design research here
 
 ## 5.2 Prototype & Evaluation 
 
