@@ -60,4 +60,14 @@ Add final prototype work here
 
 # 6.0 SCORE Analysis
 
+Write general summary of what the SCORE analysis is.
+
+## Strengths
+
+## Challenges
+
+## Options
+
+## Responses
+
 Add score analysis here
