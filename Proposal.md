@@ -53,11 +53,8 @@ A diary research study is a useful research method for the social media scope th
 
 ### 5.1.2 Design Research
 
-Design research will be done with paper prototyping and user testing through low-fidelity prototypes. The paper prototype with a horizontal approach will be created to develop the interface elements required within the application and produce an initial design of the arrangement of content. Through testing with the paper prototype, the team aims to gain an understanding of the usability of all the functions. 
+Design research will be done with user testing through low-fidelity prototyping. Typically, low-fidelity prototypes are horizontal, testing all functions of a product with little detail and functionality available. Paper prototyping and wireframes are inexpensive and easy to produce methods of design research. Both help to develop the interface elements required within an application and produce an initial design of an arrangement of content. They include basic functionality to test broad concepts such as basic visual design, content and interactivity. Through testing with a low-fidelity prototypes with the intended user demographic, the team aims to gain an understanding of the usability of all the functions. 
 
-User testing low fid
-
-This will enable the team to gain feedback over
 ## 5.2 Prototype & Evaluation 
 
 (Week 10)
