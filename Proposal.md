@@ -56,11 +56,11 @@ Design research will be done with user testing through low-fidelity prototyping.
 
 ## 5.2 Prototype & Evaluation 
 
-A medium-fidelity prototype should be completed by Week 10. It should include some aspects from the initial low-fidelity prototype and should be produced based on the feedback and results received from the user testing undertaken. Additionally it should adopt a vertical approach to include more in-depth functionality regarding... This prototype will be produced on a design tool such as Figma, which enable the team to collaborate to produce a professional application. User testing should be completed on this prototype and the results should be documented through TAM or SUS evaluations. 
+A medium-fidelity prototype should be completed by Week 10. It should include some aspects from the initial low-fidelity prototype and should be produced based on the feedback and results received from the user testing undertaken. Additionally it should adopt a vertical approach to include more in-depth functionality This prototype will be produced on a design tool such as Figma, which enable the team to collaborate to produce a professional application. User testing should be completed on this prototype to identify and resolve any issues regarding the design and features involved. Results should be documented through an evaluation system, such as SUS or TAM. 
 
 ## 5.3 Iteration & Evaluation 
 
-Adjustments should be made based on user testing completed from the previous medium-fidelity prototype and should be implemented into the prototype throughout weeks 11 and 12.
+Adjustments should be made based on user testing completed from the previous medium-fidelity prototype and should be implemented into the prototype throughout weeks 11 and 12. Results can again be documented through an evaluation system, which can be implemented into the final high-fidelity prototype. 
 
 ## 5.4 Final Prototype 
 
