@@ -92,4 +92,5 @@ Exploring a highly sensitive area such as mental health will require the team to
 
 ## 6.4 Responses
 
-Write responses here
+There will be an abundance of different responses to our product. They will range from total acceptance and adoption to stubborn sceptics. We feel that the general public would react positively toward our project as there's a general disdain for social media in its current state and improving upon this could have tangible benefits for users that are suffering.
+There will be potential responses that highlight the fact that - "It's impossible to eradicate negativity on social media". This is correct. Our project is aiming at creating a platform that encourages positivity and controls the contrary. 
