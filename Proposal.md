@@ -73,7 +73,11 @@ Write general summary of what the SCORE analysis is.
 
 ## 6.1 Strengths
 
-Write strengths here
+Having a team that can work together efficiently will be a key to creating the best possible product and success in design. We're lucky enough to have a team full of strong communicators who are all highly proficient in collaborative design teams. Our open lines of communication will allow for, seamless design iteration and timely deliveries. 
+
+Going beyond the communication,  our team of UX majors will ensure that our product will be user-centric, well polished and as beautiful as can be. Product design is a passion for the whole team therefore collaborating on this project will be enjoyable for us all. 
+
+Besides all of our technical and collaborative strengths, our team's greatest strength is arguably that we all get along socially. This will provide the ideal team environment to create our product. 
 
 ## 6.2 Challenges
 
