@@ -8,7 +8,7 @@ The _Social Media Renegades_ consists of a team of four members who work togethe
 
 ## 2.1 Team Members
 
-**Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. 
+**Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. Oscar loves to design things in his spare time. Making designs engaging and pretty is his main goal when creating anything. He has experience in web development, prototyping tools, game development and databases.   He feels the key to the best UX designs is user-focused testing and iterating on their feedback. Due to work and internships, he's a little bit pressed for time but will always complete work and reply to communications promptly. A lack of programming skills is probably his biggest weakness but he feels confident that his team can help him effectively. If he has a coffee he's happy to do any work needed!  
 
 **Alistair Harris -** Studies a dual Bachelor of Commerce and Information Technology, majoring in UX Design and Finance. 
 
