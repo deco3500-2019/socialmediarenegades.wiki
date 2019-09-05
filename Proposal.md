@@ -68,8 +68,6 @@ The final prototype will be a proof-of-concept prototype and will be presented d
 
 # 6.0 SCORE Analysis
 
-Write general summary of what the SCORE analysis is.
-
 ## 6.1 Strengths
 
 Having a team that can work together efficiently will be a key to creating the best possible product and success in design. We're lucky enough to have a team full of strong communicators who are all highly proficient in collaborative design teams. Our open lines of communication will allow for, seamless design iteration and timely deliveries. 
