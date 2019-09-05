@@ -9,7 +9,7 @@ It might be difficult to work on this concept, based on how social media always 
 
 # Design Opportunity/Concept
 
-To address the issues previously described in the problem space, our concept is a social media platform designed to prevent harm to users' self esteem. The platform will achieve this by lacking the elements that cause self-esteem issues in current social media platforms, such as: ... . Furthermore, it will employ a set of guidelines and that users are encouraged to follow in regard to how users should post, comment and use the platform. 
+To address the issues previously described in the problem space, our concept is a social media platform designed to prevent harm to users' self esteem. The platform will achieve this by lacking the harmful elements of current social media platforms, such as: ... . Furthermore, it will employ a set of guidelines that users are encouraged to follow in regard to how to post, comment and use the platform. 
 
 # Plan of Work
 ###  Initial Requirements & Design (Week 8)
