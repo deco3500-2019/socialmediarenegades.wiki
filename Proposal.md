@@ -18,7 +18,7 @@ The functionality of the platform will be similar to Instagram in the way that u
 # Plan of Work
 ###  Initial Requirements & Design (Week 8)
 
-Prior to beginning the development of the project, further research needs to be completed in order to establish a narrowed scope. 
+Prior to beginning the development of the project, further research needs to be completed in order to establish a focused scope. Research will include the discovery of which methods pose 
 
 ### Prototype & Evaluation (Week 10)
 
@@ -35,7 +35,13 @@ Add final prototype work here
 
 # Team
 
-Add info about team here
+**Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. 
+
+**Alistair Harris -** Studies a dual Bachelor of Commerce and Information Technology, majoring in UX Design and Finance. 
+
+**Piyumi Pathirana -** Studies a dual Bachelor of Business Management and Information Technology, majoring in UX Design and Marketing. 
+
+**Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design.  
 
 # SCORE Analysis
 
