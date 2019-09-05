@@ -18,7 +18,7 @@ The functionality of the platform will be similar to Instagram in the way that u
 # Plan of Work
 ###  Initial Requirements & Design (Week 8)
 
-Add initial requirements here
+Prior to beginning the development of the project, further research needs to be completed in order to establish a narrowed scope. 
 
 ### Prototype & Evaluation (Week 10)
 
