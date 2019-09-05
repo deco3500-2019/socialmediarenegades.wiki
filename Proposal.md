@@ -20,7 +20,6 @@ The _Social Media Renegades_ consists of a team of four members who work togethe
 
 The problem space that the team will be exploring is the impact that social health has on mental health.  The research the team has gathered to this point has strongly indicated that social media is having a negative impact on its user’s mental health. More specifically, the younger demographic of teenagers is being affected the most. There are many reasons why this is the case but ultimately, they all lead back to the feeling of a low self-esteem as a result of competing with others in an online environment. This can come in various forms such as negative comments, number of likes on photos and posts or even more generally, other people portraying these incredible lives, that seem impossible to achieve. All of these negative features can make it extremely challenging mentally for these individuals and without proper guidance or preventative measures they become very vulnerable.
 
-
 # 4.0 Design Opportunity/Concept
 
 To address our problem space, we are proposing a social media platform that prevents harm to its users' self-esteem. The platform will achieve this by avoiding the harmful elements of current social media platforms, such as negative comments, competition and bullying etc. Furthermore, it will employ a set of guidelines and rules that users are encouraged to follow regarding how to post, comment and use the platform. Ultimately, it will create a friendlier environment for users to conduct online social interactions.
@@ -29,7 +28,7 @@ The functionality of the platform will be similar to Instagram in the way that u
 
 # 5.0 Plan of Work
 
-To ensure the team is on track with the development of the project, a plan outlining tasks and goals to achieve will be listed and when they should be completed by. This will ensure that the team can efficiently and effectively complete tasks with the necessary preparation that has been completed. 
+To ensure the team is on track with the development of the project, a plan outlining the tasks and goals to be achieved will be listed as well as when they should be completed by. This will ensure that the team can efficiently and effectively complete tasks with the necessary preparation that has been completed. 
 
 ## 5.1 Initial Requirements & Design 
 
@@ -37,7 +36,7 @@ In order to begin the development of the project, user and design research needs
 
 ### 5.1.1 User Research
 
-Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use. Research regarding users will begin by collecting data from surveys, interviews and diary studies. 
+Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use and that will address issues relating to their mental health that they deem useful. Research regarding users will begin by collecting data from surveys, interviews and diary studies. 
 
 **Surveys**
 
@@ -49,15 +48,15 @@ Similar to surveys, interviews allow for users to collect qualitative data and s
 
 **Diary Studies**
 
-A diary research study is a useful research method for the social media scope that is being explored. This particular method of research collects qualitative data about the users behaviours, activities and experiences when using social media. It is an effective method for documenting any opinions and frustrations that a user may experience when completing tasks. 
+A diary research study is a useful research method for the social media scope that is being explored. This particular method of research collects qualitative data about the users behaviours, activities and experiences when using social media. It is an effective method for documenting any opinions and frustrations that a user may experience when completing tasks. A diary study can be completed with users on existing social media platforms, such as Instagram, to invoke responses about their experiences and thoughts towards particular aspects of the platform. 
 
 ### 5.1.2 Design Research
 
-Design research will be done with user testing through low-fidelity prototyping. Typically, low-fidelity prototypes are horizontal, testing all functions of a product with little detail and functionality available. Paper prototyping and wireframes are inexpensive and easy to produce methods of design research. Both help to develop the interface elements required within an application and produce an initial design of an arrangement of content. They include basic functionality to test broad concepts such as basic visual design, content and interactivity. Through testing with a low-fidelity prototypes with the intended target audience, the team aims to gain an understanding of the usability of all the functions. 
+Design research will be done with user testing through low-fidelity prototyping. Typically, low-fidelity prototypes are horizontal, testing all functions of a product with little detail and functionality available. Paper prototyping and wireframes are inexpensive and easy to develop methods of low-fidelity prototypes. Both help to develop the interface elements required within an application and produce an initial design of an arrangement of content. They include basic functionality to test broad concepts such as basic visual design, content and interactivity. Through testing with a low-fidelity prototypes with the intended target audience, the team aims to gain an understanding of the usability of all the functions. 
 
 ## 5.2 Prototype & Evaluation 
 
-A medium-fidelity prototype should be completed by Week 10, and should be produced based on the feedback and results received from the low-fidelity prototype. Additionally it should adopt a vertical approach to include more in-depth functionality regarding... User testing should be completed on this prototype and the results should be documented through TAM or SUS evaluations. 
+A medium-fidelity prototype should be completed by Week 10. It should include some aspects from the initial low-fidelity prototype and should be produced based on the feedback and results received from the user testing undertaken. Additionally it should adopt a vertical approach to include more in-depth functionality regarding... This prototype will be produced on a design tool such as Figma, which enable the team to collaborate to produce a professional application. User testing should be completed on this prototype and the results should be documented through TAM or SUS evaluations. 
 
 ## 5.3 Iteration & Evaluation 
 
@@ -65,7 +64,7 @@ Adjustments should be made based on user testing completed from the previous med
 
 ## 5.4 Final Prototype 
 
-The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. This will be achieved using softwares such as Figma, which enable the team to collaborate to produce a professional application. 
+The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. 
 
 # 6.0 SCORE Analysis
 
@@ -85,7 +84,8 @@ Our biggest challenge is clear - programming! Having four designers is an excell
 
 Another challenge to consider is the intricacies around mental health.  We must tread carefully around mental health as it's a highly sensitive topic.
 
-Furthermore, all of our team members are quite busy throughout the week so finding a time that we can effectively collaborate could be potentially problematic. 
+Furthermore, all of our team members are quite busy throughout the week so finding a time that we can effectively collaborate could be potentially problematic.
+ 
 ## 6.3 Options
 
 Write options here
