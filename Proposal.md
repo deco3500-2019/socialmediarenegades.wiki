@@ -77,7 +77,7 @@ Having a team that can work together efficiently will be a key to creating the b
 
 Going beyond the communication,  our team of UX majors will ensure that our product will be user-centric, well polished and as beautiful as can be. Product design is a passion for the whole team therefore collaborating on this project will be enjoyable for us all. 
 
-Besides all of our technical and collaborative strengths, our team's greatest strength is arguably that we all get along socially. This will provide the ideal team environment to create our product. 
+Besides all of our technical and collaborative skills, our team's greatest strength is arguably that we all get along well. This will provide the ideal team environment to create our product. 
 
 ## 6.2 Challenges
 
