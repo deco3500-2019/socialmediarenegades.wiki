@@ -71,18 +71,18 @@ The final prototype will be a proof-of-concept prototype and will be presented d
 
 Write general summary of what the SCORE analysis is.
 
-## Strengths
+## 6.1 Strengths
 
 Write strengths here
 
-## Challenges
+## 6.2 Challenges
 
 Write challenges here
 
-## Options
+## 6.3 Options
 
 Write options here
 
-## Responses
+## 6.4 Responses
 
 Write responses here
