@@ -2,6 +2,16 @@
 
 Add intro here
 
+# Team
+
+**Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. 
+
+**Alistair Harris -** Studies a dual Bachelor of Commerce and Information Technology, majoring in UX Design and Finance. 
+
+**Piyumi Pathirana -** Studies a dual Bachelor of Business Management and Information Technology, majoring in UX Design and Marketing. Piyumi enjoys good food, travelling and having a laugh. She works well within a team, having had most of her degree based on group assessment. She enjoys working with design and building wireframes and low to medium fidelity prototypes, however she would look to gain more experience surrounding the production of high fidelity prototypes. In particular, she feels she lacks coding skills which therefore affects her ability to produce high fidelity prototypes that are up to her standards. Hence, during the duration of this project she aims to place an emphasis on
+
+**Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design.
+
 # Domain/Problem Space
 
 Add domain here.
@@ -31,17 +41,6 @@ Add iteration and eval here
 ### Final Prototype (Week 13)
 
 Add final prototype work here
-
-
-# Team
-
-**Oscar Dunstan -** Studies a Bachelor of Information Technology, majoring in UX Design. 
-
-**Alistair Harris -** Studies a dual Bachelor of Commerce and Information Technology, majoring in UX Design and Finance. 
-
-**Piyumi Pathirana -** Studies a dual Bachelor of Business Management and Information Technology, majoring in UX Design and Marketing. 
-
-**Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design.  
 
 # SCORE Analysis
 
