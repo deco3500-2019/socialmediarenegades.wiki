@@ -57,18 +57,15 @@ Design research will be done with user testing through low-fidelity prototyping.
 
 ## 5.2 Prototype & Evaluation 
 
-(Week 10)
-Add prototype and eval here
+A medium-fidelity prototype should be completed by Week 10, and should be based on the feedback and results received from the low-fidelity prototype. Additionally it should include more in-depth functionality regarding...
 
 ## 5.3 Iteration & Evaluation 
 
-(Week 11 & 12)
-Add iteration and eval here
+Adjustments should be made based on user testing completed from the previous medium-fidelity prototype and should be implemented into the prototype throughout weeks 11 and 12. 
 
 ## 5.4 Final Prototype 
 
-(Week 13)
-Add final prototype work here
+The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. This will be achieved using softwares such as Figma, which enable the team to collaborate to produce a professional application. 
 
 # 6.0 SCORE Analysis
 
