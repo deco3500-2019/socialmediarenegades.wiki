@@ -39,9 +39,19 @@ In order to begin the development of the project, user and design research needs
 
 Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use. Research regarding users will begin by collecting data from surveys, interviews and diary research. 
 
+Surveys conducted allow for quantitative and qualitative data to be collected. These surveys will aid in identifying the needs of users as well as a weight to which elements a user places emphasis on. Additionally, surveys will also highlight aspects that users feel are not necessary. 
+
+Similar to surveys, interviews allow for users to 
+
+A diary research study is a useful research method for the social media scope that is being explored. This particular method of research will allow the team to collect qualitative data about the users behaviours, activities and experiences when using social media. 
+
 ### 5.1.2 Design Research
 
-Design research here
+Design research will be done with paper prototyping and user testing through low-fidelity prototypes. The paper prototype with a horizontal approach will be created to develop the interface elements required within the application and produce an initial design of the arrangement of content. Through testing with the paper prototype, the team aims to gain an understanding of the usability of all the functions. 
+
+User testing low fid
+
+This will enable the team to gain feedback over
 
 ## 5.2 Prototype & Evaluation 
 
@@ -64,10 +74,16 @@ Write general summary of what the SCORE analysis is.
 
 ## Strengths
 
+Write strengths here
+
 ## Challenges
+
+Write challenges here
 
 ## Options
 
+Write options here
+
 ## Responses
 
-Add score analysis here
+Write responses here
