@@ -60,11 +60,11 @@ A medium-fidelity prototype should be completed by Week 10. It should include so
 
 ## 5.3 Iteration & Evaluation 
 
-Adjustments should be made based on user testing completed from the previous medium-fidelity prototype and should be implemented into the prototype throughout week 11. During week 12, a second round of user testing should be conducted, following an evaluation method such as a heuristic or pluralistic walkthrough that focuses on the most important aspects of functionality within the application. Results following this round of testing can again be documented through an evaluation system, which can be implemented into the final high-fidelity prototype. 
+Adjustments should be made based on user testing completed from the previous medium-fidelity prototype and should be implemented into the prototype throughout Week 11. During Week 12, a second round of user testing should be conducted, following an evaluation method such as a heuristic or pluralistic walkthrough that focuses on the most important aspects of functionality within the application. Results following this round of testing can again be documented through an evaluation system, which can be implemented into the final high-fidelity prototype. 
 
 ## 5.4 Final Prototype 
 
-The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. 
+The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in Week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. 
 
 # 6.0 SCORE Analysis
 
