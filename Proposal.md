@@ -29,12 +29,11 @@ The functionality of the platform will be similar to Instagram in the way that u
 
 # 5.0 Plan of Work
 
-To ensure the team is on track with the development of the project, a plan outlining tasks and goals to achieve will be listed. 
+To ensure the team is on track with the development of the project, a plan outlining tasks and goals to achieve will be listed and when they should be completed by. This will ensure that the team can efficiently and effectively complete tasks with the necessary preparation that has been completed. 
 
 ## 5.1 Initial Requirements & Design 
 
-(Week 8)
-In order to begin the development of the project, user research needs to be conducted to investigate how the intended user demographic will use the application. 
+In order to begin the development of the project, research needs to be conducted to investigate how the intended user demographic will use the application. The _Social Media Renegades_ will aim to have the majority of research completed by Week 8.
 
 ## 5.2 Prototype & Evaluation 
 
