@@ -18,9 +18,8 @@ The _Social Media Renegades_ consists of a team of four members who work togethe
 
 # 3.0 Domain/Problem Space
 
-Add domain here.
+The problem space that the team will be exploring is the impact that social health has on mental health.  The research the team has gathered to this point has strongly indicated that social media is having a negative impact on its user’s mental health. More specifically, the younger demographic of teenagers is being affected the most. There are many reasons why this is the case but ultimately, they all lead back to the feeling of a low self-esteem as a result of competing with others in an online environment. This can come in various forms such as negative comments, number of likes on photos and posts or even more generally, other people portraying these incredible lives, that seem impossible to achieve. All of these negative features can make it extremely challenging mentally for these individuals and without proper guidance or preventative measures they become very vulnerable.
 
-It might be difficult to work on this concept, based on how social media always has negative associations, however... 
 
 # 4.0 Design Opportunity/Concept
 
