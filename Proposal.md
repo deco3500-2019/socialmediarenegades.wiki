@@ -88,7 +88,7 @@ Furthermore, all of our team members are quite busy throughout the week so findi
  
 ## 6.3 Options
 
-Write options here
+Exploring a highly sensitive area such as mental health will require the team to be constantly considering the impact we're having on individuals suffering. This could potentially hinder areas such as user testing and overall product design. Although this increases the incentive for designing around this space. Our team has a genuine opportunity to create a product that can undoubtedly help our users. 
 
 ## 6.4 Responses
 
