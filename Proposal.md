@@ -81,8 +81,11 @@ Besides all of our technical and collaborative skills, our team's greatest stren
 
 ## 6.2 Challenges
 
-Write challenges here
+Our biggest challenge is clear - programming! Having four designers is an excellent way to create a beautiful prototype, that is easy to use but without the backend functionality - our efforts will be redundant. A collaborative approach to our programming will be needed if we're to create the best possible prototype. 
 
+Another challenge to consider is the intricacies around mental health.  We must tread carefully around mental health as it's a highly sensitive topic.
+
+Furthermore, all of our team members are quite busy throughout the week so finding a time that we can effectively collaborate could be potentially problematic. 
 ## 6.3 Options
 
 Write options here
