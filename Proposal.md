@@ -64,9 +64,11 @@ Adjustments should be made based on user testing completed from the previous med
 
 ## 5.4 Final Prototype 
 
-The final prototype will be a proof-of-concept prototype and will be presented during the final week of the semester in Week 13. It will be close to a high-fidelity prototype and will function and be displayed as how a completed application would. 
+The final prototype will be a proof-of-concept high-fidelity prototype and will be presented during the final week of the semester in Week 13. The prototype and will function and be displayed how a completed application would. It will be a culmination of the many weeks of research, user testing, iteration and evaluation which should successfully exhibit functionalities that aim to reduce negativity that surrounds teenage mental health and encourage positivity through social media.  
 
-# 6.0 SCORE Analysis
+# 6.0 SCOR(E) Analysis
+
+A score analysis will outline the various strengths and challenges within the team and surrounding the project, opportunities and risks that exist around the domain and the production of the application, and will explore how the project might be responded to based on the sensitivity of the domain.
 
 ## 6.1 Strengths
 
