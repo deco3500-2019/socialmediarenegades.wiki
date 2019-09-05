@@ -19,6 +19,7 @@ The _Social Media Renegades_ consists of a team of four members who work togethe
 # 3.0 Domain/Problem Space
 
 Add domain here.
+
 It might be difficult to work on this concept, based on how social media always has negative associations, however... 
 
 # 4.0 Design Opportunity/Concept
