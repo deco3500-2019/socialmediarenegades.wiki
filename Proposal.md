@@ -37,13 +37,19 @@ In order to begin the development of the project, user and design research needs
 
 ### 5.1.1 User Research
 
-Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use. Research regarding users will begin by collecting data from surveys, interviews and diary research. 
+Research on the intended users is crucial to the project as it allows the team to focus on the users needs, behaviours and motivations. This will provide information to develop an application that users will be more motivated to use. Research regarding users will begin by collecting data from surveys, interviews and diary studies. 
+
+**Surveys**
 
 Surveys conducted allow for quantitative and qualitative data to be collected. These surveys will aid in identifying the needs of users as well as a weight to which elements a user places emphasis on. Additionally, surveys will also highlight aspects that users feel are not necessary. 
 
-Similar to surveys, interviews allow for users to 
+**Interviews**
 
-A diary research study is a useful research method for the social media scope that is being explored. This particular method of research will allow the team to collect qualitative data about the users behaviours, activities and experiences when using social media. 
+Similar to surveys, interviews allow for users to collect qualitative data and some quantitative data. Interviews tend to be more personal, and therefore can evoke different responses that are based more on feelings and emotions. Interviews also allow for a wider scope of information to be recorded as interviewees are not limited to set questions like surveys are, therefore they have the liberty to express their feelings and thoughts. 
+
+**Diary Studies**
+
+A diary research study is a useful research method for the social media scope that is being explored. This particular method of research collects qualitative data about the users behaviours, activities and experiences when using social media. It is an effective method for documenting any opinions and frustrations that a user may experience when completing tasks. 
 
 ### 5.1.2 Design Research
 
@@ -52,7 +58,6 @@ Design research will be done with paper prototyping and user testing through low
 User testing low fid
 
 This will enable the team to gain feedback over
-
 ## 5.2 Prototype & Evaluation 
 
 (Week 10)
