@@ -26,7 +26,7 @@ To address our problem space, we are proposing a social media platform that prev
 
 ## 4.1 Target Audience
 
-Although the team is aware of social media’s impact across a large user base, the focus will be on the teenager demographic. The reason for this choice is that teenagers experience these emotions a lot stronger as it is naturally a developing and competitive environment at this age. This will make the group easier to test prototypes, especially when it comes to consistency across many different users in this age bracket. 
+Although the team is aware of social media’s impact across a large user base, the focus will be on the teenager demographic. The reason for this choice is that teenagers experience these emotions a lot stronger as it is naturally a developing and competitive environment at this age. This will make the group easier to test prototypes on, and in particular the results and feedback should remain reasonably consistent across the age bracket.
 
 ## 4.2 Functionality
 
