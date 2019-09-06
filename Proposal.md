@@ -14,7 +14,8 @@ The _Social Media Renegades_ consists of a team of four members who work togethe
 
 **Piyumi Pathirana -** Studies a dual Bachelor of Business Management and Information Technology, majoring in UX Design and Marketing. Piyumi enjoys good food, travelling and having a laugh. She works well within a team, having had most of her degree based on group assessment. She enjoys working with design and building wireframes and low to medium fidelity prototypes, however she would look to gain more experience surrounding the production of high fidelity prototypes. In particular, she feels she lacks coding skills which therefore affects her ability to produce high fidelity prototypes that are up to her standards. Hence, during the duration of this project she aims to place an emphasis on working towards enhancing those particular areas when producing the final proof-of-concept prototype.
 
-**Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design.
+**Ben Williams -** Studies a Bachelor of Information Technology, majoring in UX Design. Ben loves design, art and music. In his spare time he produces trap beats to develop his sound design skills. He has experience working in backend web development at a travel media company. At uni, Ben is studying UX design, where he is constantly developing his design skillset and learning about human and computer interaction. He's interested in the problem domain of this project about social media's affect on mental health as it's very relevant. During this semester Ben aims to develop his team work skills and in particular learn about design computing in a social context. 
+
 
 # 3.0 Domain/Problem Space
 
