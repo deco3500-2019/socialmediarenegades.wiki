@@ -29,5 +29,20 @@ The group is slightly concerned with what prototype we will actually programm fo
 The team will continue to work on our research before we formulate our initial designs. Once we understand what our users needs/want we will start creating mock ups that we can test and iterate on.
 Our current plans with time frames are:
 
+By next session (week ten - Wednesday):
+*  Have all diary research interviews done
+*  Collate and review all data from diary research
+*  Created a design for the prototype, maybe have already begun on medium-fidelity prototype
+
+
+By Friday/Sunday week ten:
+* Medium-fidelity prototype completed
+
+During mid-semester break:
+* Conduct user testing on medium-fidelity prototype
+
+By week eleven session (Wednesday):
+* Collect all user testing data to find improvements to be made for high-fidelity prototype
+
  
 
