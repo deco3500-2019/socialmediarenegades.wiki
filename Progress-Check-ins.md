@@ -1,0 +1,21 @@
+# Introduction
+This page will have periodic check-ins to detail progress, design iterations, problems and any general updates made with the project. These updates will begin after the first stand up.
+
+## Week Nine - Research and concept focusing
+
+### Introduction
+
+Previous weeks have seen the group focusing on refining our concept. The initial pitch received great feedback that allowed the group to review our current concept and iterate on it further. The feedback provided the group a base platform for our initial concept - an augmented social media that concentrates on the positive content users post. Once the group had consensus we knew that further research was essential for future designs. 
+
+### Research
+
+Currently the group is looking into conducting an ample level of research. As our concept relies heavily on positive and negative content we needed to define what this content is. There is quite a high level of subjectivity when looking at the affect of content, this is why the group decided to conduct a observed diary study. We are asking users to browse their 'Instagram' and highlight positive and negative content. The team will observe how they scroll through their feed, posts they stop on and or like. After these questions we then pivot into more concept related questions. We ask users about the validity of the concept and individual features. This will provide some preliminary feedback on features that we plan to implement in the concept.
+
+### Work Flow Ideation
+
+As a team we all sat down together and brainstormed our initial work flow of the user posting a photo. 
+This was highly beneficial for the teams as it put us all on the same page. The group walked through the user flow of uploading a photo and then a user viewing said photo. Each idea and step was discussed as a group which lead to a final design that were all happy with.
+
+[Imgur](https://i.imgur.com/XCA9mkI.jpg)
+ 
+
