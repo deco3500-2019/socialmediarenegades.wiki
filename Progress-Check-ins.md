@@ -16,6 +16,6 @@ Currently the group is looking into conducting an ample level of research. As ou
 As a team we all sat down together and brainstormed our initial work flow of the user posting a photo. 
 This was highly beneficial for the teams as it put us all on the same page. The group walked through the user flow of uploading a photo and then a user viewing said photo. Each idea and step was discussed as a group which lead to a final design that were all happy with.
 
-[Imgur](https://i.imgur.com/XCA9mkI.jpg)
+[Work Flow - User posting & viewing a photo](https://i.imgur.com/XCA9mkI.jpg)
  
 
