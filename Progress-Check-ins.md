@@ -6,6 +6,9 @@ This page will have periodic check-ins to detail progress, design iterations, pr
 ### Introduction
 
 Previous weeks have seen the group focusing on refining our concept. The initial pitch received great feedback that allowed the group to review our current concept and iterate on it further. The feedback provided the group a base platform for our initial concept - an augmented social media that concentrates on the positive content users post. Once the group had consensus we knew that further research was essential for future designs. 
+Initial work included a brainstorming session where the team looked into any ideas of considerations we had in regards to the concept. This was extremely rough but highly valuable for design ideation and considerations.
+
+[Concept Ideas and Considerations](https://i.imgur.com/uVxs66p.jpg)
 
 ### Research
 
@@ -17,5 +20,14 @@ As a team we all sat down together and brainstormed our initial work flow of the
 This was highly beneficial for the teams as it put us all on the same page. The group walked through the user flow of uploading a photo and then a user viewing said photo. Each idea and step was discussed as a group which lead to a final design that were all happy with.
 
 [Work Flow - User posting & viewing a photo](https://i.imgur.com/XCA9mkI.jpg)
+
+###Issues
+Currently the team hasn't run into any issues. However there are a few areas of concern with future work.
+The group is slightly concerned with what prototype we will actually programm for the showcase. As our team is quite design heavy we wanted to get a jump start on the programming to provide us an ample amount of time to design, refine and test. 
+
+### Future Work
+The team will continue to work on our research before we formulate our initial designs. Once we understand what our users needs/want we will start creating mock ups that we can test and iterate on.
+Our current plans with time frames are:
+
  
 
