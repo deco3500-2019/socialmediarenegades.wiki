@@ -21,7 +21,7 @@ This was highly beneficial for the teams as it put us all on the same page. The 
 
 [Work Flow - User posting & viewing a photo](https://i.imgur.com/XCA9mkI.jpg)
 
-###Issues
+### Issues
 Currently the team hasn't run into any issues. However there are a few areas of concern with future work.
 The group is slightly concerned with what prototype we will actually programm for the showcase. As our team is quite design heavy we wanted to get a jump start on the programming to provide us an ample amount of time to design, refine and test. 
 
