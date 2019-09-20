@@ -1,7 +1,7 @@
 # Introduction
 This page will have periodic check-ins to detail progress, design iterations, problems and any general updates made with the project. These updates will begin after the first stand up.
 
-## Week Nine - Research and concept focusing
+## Week Nine - Research and Concept Iteration
 
 ### Introduction
 
