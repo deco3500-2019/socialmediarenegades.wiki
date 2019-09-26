@@ -71,3 +71,9 @@ This week we continued to conduct diary studies with our testers. Even without c
 | How would you feel on receiving feedback (written) that a post of yours was negative?                                                         	| * Appreciate the feedback * Find it stressful, wouldn’t want to offend anyone (particularly a random person)                                                                                     	|
 | Would this aspect change if other users could not see the impact of other peoples’ opinions?                                                  	|  * Felt like they wouldn’t want anyone to see if they had a negative affect on others * Would still feel sad but glad people couldn’t see it                                                      	|
 | What if the feedback wasn’t written (was presented as images)?                                                                                	| * Wouldn’t make a big difference * Understands what general reactions means                                                                                                                      	|
+
+### Results & Findings
+
+Despite a few differences between genders the team found that a majority of results were quite similar to each other and our initial predictions. There were a handful of interesting findings that will help the team shape and build our initial concepts. Primarily, it was interesting to see that testers would prefer to see post feedback via images. This provides some framework for our initial designs. 
+
+### Initial Concepts 
