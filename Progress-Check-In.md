@@ -53,14 +53,8 @@ This week we continued to conduct diary studies with our testers. Even without c
 
 | Questions                                                                                                                                     	| Responses                                                                                                                                                                                      	|
 |-----------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Can you tell me what kind of posts make you feel happy?                                                                                       	|  - Family and friends  
-|- Holidays  
-|- Favourite sports teams  
-|- Memes  
-|- Aesthetic things ie. travel pics  
-|- Food  
-|- Funny videos                                                               	|
-| What kind of posts make you feel sad?                                                                                                         	| * Jealousy from FOMO *Overly political posts * Peoples outlying opinions * Posts attacking others * Ads * Tragic incidents                                                                          	|
+| Can you tell me what kind of posts make you feel happy?                                                                                       	  - Family and friends  - Holidays  - Favourite sports teams  - Memes  - Aesthetic things ie. travel pics  - Food  - Funny videos                                                               	|
+| What kind of posts make you feel sad?                                                                                                         | * Jealousy from FOMO *Overly political posts * Peoples outlying opinions * Posts attacking others * Ads * Tragic incidents                                                                          	|
 | If they pause on a post/like a post:  * Why did you pause on this post? * What did you like about this post? * How does this post make you feel? 	| * Friends posts - instinct to like *Holidays destination - want to know where it is * Posts with text on it and they read it * Informative videos - ie. makeup                                    	|
 | If they scroll past a post:  * Why did you scroll past that post?                                                                              	| * Random celebrities they didn’t care about * Too much text                                                                                                                                      	|
 | What posts appeal to you?  * Why do these posts appeal to you?                                                                                 	| * Pictures of interests (dog, football, girls, aesthetic things, cars)                                                                                                                          	|
