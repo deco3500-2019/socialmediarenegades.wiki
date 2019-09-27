@@ -47,11 +47,11 @@ By week eleven session (Wednesday):
 ***
 ## Week Ten - Research consolidation and initial UI concepts
 ### Research consolidation
-This week we continued to conduct diary studies with our testers. Even without compiling our research the team noticed clear trends with our research. Our testers had consistent responses that provided the team a great insight into how each tester used and interacted with social media. At our group meeting on Wednesday we compiled all of our findings and discussed future iterations based on these findings.
+This week we continued to conduct diary studies with our testers. Even without compiling our research the team noticed clear trends with our research. Our testers had consistent responses that provided the team with a great insight into how each tester used and interacted with social media. At our group meeting on Wednesday, we compiled all of our findings and discussed future iterations based on these findings.
 
 ### Research Findings
 
-| Questions                                                                                                                                     	| Responces                                                                                                                                                                                      	|
+| Questions                                                                                                                                     	| Responses                                                                                                                                                                                      	|
 |-----------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Can you tell me what kind of posts make you feel happy?                                                                                       	|  - Family and friends  - Holidays  - Favourite sports teams  - Memes  - Aesthetic things ie. travel pics  - Food  - Funny videos                                                               	|
 | What kind of posts make you feel sad?                                                                                                         	| * Jealousy from FOMO *Overly political posts * Peoples outlying opinions * Posts attacking others * Ads * Tragic incidents                                                                          	|
@@ -87,6 +87,10 @@ After a review, the team decided that gradients were far better suited to the pr
 Our first logo choice was a simple '+'. We felt this translated quite well to our goal of being positive.
 After some iteration, we decided to place a circle around the '+' as it was a little too simple.
 
-  [Initial Logo](https://i.imgur.com/225JRca.png)
-  [Updated Logo](https://i.imgur.com/XXsG0Lg.png)
+* [Initial Logo](https://i.imgur.com/225JRca.png)
+* [Updated Logo](https://i.imgur.com/XXsG0Lg.png)
+
+The next step for the team was to create a working flow to text the rough layout of the product. By begining the UI layout the team felt we were making some real progress in the development of the project. The first layout will include a handful of basic posts to see how they will appear in context. Different styles on bottom navigation were also trialled. Working with different colours and backgrounds to finetune the navigation was essential as it's one of the most important UX elements to get right.
+
+[Initial UI Design](https://i.imgur.com/r91wDwX.png)
 
