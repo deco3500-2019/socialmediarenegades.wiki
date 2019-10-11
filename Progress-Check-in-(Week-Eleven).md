@@ -13,6 +13,6 @@ The initial design included Emoji's or reaction on the bottom of each post. This
 
 We decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner.
 
-*[Updated Icons](https://i.imgur.com/uOkPRXp.png)
+* [Updated Icons](https://i.imgur.com/uOkPRXp.png)
 
-*[Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
+* [Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
