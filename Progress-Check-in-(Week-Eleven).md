@@ -16,6 +16,24 @@ We decided to transition toward a 'Facebook' model, where the emojis are hidden 
 * [Updated Icons](https://i.imgur.com/uOkPRXp.png)
 * [Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
 
-## Brand change - Proton
+## Adding Branding - Proton
 Although not necessary for this project we decided to give the app a brand. When we were navigating in the initial designs the team noticed that the initial logo of a + Icon in a circle looks way too much like an upload icon. To get around this the team decided to create a brand. In a bid to stick to the positivity theme we decided to call the app 'Proton', this was because a proton is always positive (Just like our app!).  
+
+[Landing Page](https://i.imgur.com/03jxlgK.jpg)
+[Top Navigation](https://i.imgur.com/hVUhzNz.png)
+
+## Designing other pages
+Once we'd created the basic elements for design the team could delve into creating all of the pages we'd need to test the prototype. This was quite a lengthy exercise due to the sheer quantity of pages needed. In addition to designing every page, the team also had to design the multiple states to each page. By doing this we knew we'd create a high-quality prototype that would be a better representation of the final product. 
+### Pages in their static states
+* [Home Page](https://i.imgur.com/UQpBf3w.jpg)
+* [Post Review](https://i.imgur.com/AqaqsRE.jpg)
+* [Profile](https://i.imgur.com/7klwqPh.jpg)
+* [Uploading a photo](https://i.imgur.com/5R9bPJK.jpg)
+* [Uploading a photo - Selecting a category](https://i.imgur.com/6y6xBdC.jpg)
+* [Uploading text](https://i.imgur.com/HwV8gMq.jpg)
+
+
+
+
+
 
