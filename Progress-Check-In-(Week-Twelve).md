@@ -10,7 +10,7 @@ The team decided that out programmed functionality for this prototype will be th
 
 Currently, there are a few issues for the team. Primarily, we want to make an end to end experience where our testers can use the full app prototype and the hosted 'Upload' feature but the team can't work out how to link in a Figma prototype. This isn't a huge issue as we can just have two experiences for our testing but the team wants the prototype in just one experience.
 
-Another issue the team is facing is prototype complexity! Our Figma prototype mockup has so many transition links between pages that it is confusing the team as to what state the app is at. This isn't a pressing issue but it is affecting productivity as we need to get our head around the sheer volume of transitions. 
+Another issue the team is facing is prototype complexity! Our Figma prototype mockup has so many transition links between pages that it is confusing the team as to what state the app is in. This isn't a pressing issue but it is affecting productivity as we need to get our head around the sheer volume of transitions. 
 
 ![Imgur](https://i.imgur.com/ebI4OqS.jpg)
 
