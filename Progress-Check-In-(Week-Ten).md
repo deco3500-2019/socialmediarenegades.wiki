@@ -33,18 +33,18 @@ Despite a few differences between genders the team found that a majority of resu
 
 To kick start the design process the team wanted to focus on elements that span across the whole project whilst also being easy to tackle so initially we started to work on basic elements such as colour scheme, font styles and logos. We knew our colour scheme needed a sizable amount of vibrancy as we wanted to enhance the positivity of the concept. We made a handful of potential colours.
 
-[List of Potential Colours](https://i.imgur.com/eFN6TQ7.png)
+![List of Potential Colours](https://i.imgur.com/eFN6TQ7.png)
 
 After a review, the team decided that gradients were far better suited to the product as they added a certain level of vibrancy and pop to the product. After further consideration, the first orange and blue gradients were selected as they supported the positive aesthetic the team was aiming for. Further testing will be done before was can decide between the two colours.
 
 Our first logo choice was a simple '+'. We felt this translated quite well to our goal of being positive.
 After some iteration, we decided to place a circle around the '+' as it was a little too simple.
 
-* [Initial Logo](https://i.imgur.com/225JRca.png)
-* [Updated Logo](https://i.imgur.com/XXsG0Lg.png)
+![Initial Logo](https://i.imgur.com/225JRca.png)
+![Updated Logo](https://i.imgur.com/XXsG0Lg.png)
 
 The next step for the team was to create a working flow to test the rough layout of the product. By beginning the UI layout the team felt we were making some real progress in the development of the project. The first layout will include a handful of basic posts to see how they will appear in context. Different styles on bottom navigation were also trialled. Working with different colours and backgrounds to finetune the navigation was essential as it's one of the most important UX elements to get right.
 
-[Initial UI Design](https://i.imgur.com/r91wDwX.png)
+![Initial UI Design](https://i.imgur.com/r91wDwX.png)
 
 
