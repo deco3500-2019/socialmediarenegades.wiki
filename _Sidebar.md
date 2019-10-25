@@ -2,7 +2,7 @@
 
 Conference Poster
 
-Design Process
+[Design Process Overview](https://github.com/deco3500-2019/socialmediarenegades/wiki/Design-Process-Overview)
 
 [Proton Prototype](https://www.figma.com/proto/XIMJRTMvYqAELto1WcHWNV/Prototype-Real-Deal?node-id=0%3A1&viewport=599%2C168%2C0.03125&scaling=contain)
 
