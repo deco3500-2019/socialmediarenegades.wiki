@@ -1,3 +1,3 @@
-![Proton](images/Proton%20word%20Blue%20Gradient.png)
+![](https://raw.githubusercontent.com/deco3500-2019/socialmediarenegades/master/images/Proton.png)
 
-Welcome to the socialmediarenegades wiki!
+
