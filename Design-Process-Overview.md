@@ -15,6 +15,7 @@ The final product is a mobile application that is similar to other existing plat
 * Designed & Produced the Poster
 * Design ideas for the application
 * Documentation
+* Proposal Documentation
 
 **Oscar Dunstan**
 * JavaScript Programming
@@ -27,3 +28,5 @@ The final product is a mobile application that is similar to other existing plat
 
 **Ben Williams**
 * JavaScript programming
+* Figma Prototyping
+* Proposal Documentation
