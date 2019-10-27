@@ -28,7 +28,7 @@
 
 [Diary Study](https://github.com/deco3500-2019/socialmediarenegades/wiki/Diary-Study)
 
-User Testing
+[User Testing](https://github.com/deco3500-2019/socialmediarenegades/wiki/User-Testing)
 
 
 
