@@ -16,7 +16,14 @@ _Problem B:_ Application is intended to show the real world, however images do n
 
 _Solution B:_ Change images to not be as stylised and present more normal things such as selfies and rough images. 
 
+**Before (left) vs After (right):**
+
+![News Feed Blue 1](https://user-images.githubusercontent.com/30398153/67643503-e88acd80-f963-11e9-90d2-7839a8835ce9.png)
+![News Feed Blue 2](https://user-images.githubusercontent.com/30398153/67643835-5edcff00-f967-11e9-84dc-a061dc37056f.png)
+
 ### Future Recommendations
 Overall, the Social Media Renegades have truly enjoyed developing an app that attempts to reduce the stigma of using social media in a negative light. However, having tackled quite a broad and difficult topic within a short period of time, there are still many aspects within the application that could be handled differently and could be included.
 
 The biggest aspect that the team would ideally want to look at is further research into what is construed as 'negative' and 'positive'. As many people have varying definitions of these words, it is difficult to define these terms and create an app that aims to remove 'negative' posts and promote 'positive' posts. Should the app be continued, the team would try to eliminate the use of promoting these words and use varying words that have less broad definitions. 
+
+Another suggestion would be to limit people from retaking photos, so that users are posting their real and raw life.
