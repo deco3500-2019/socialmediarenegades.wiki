@@ -9,7 +9,6 @@ Given this feedback, we decided to transition toward a 'Facebook' model, where t
 
 ![Updated Icons](https://i.imgur.com/uOkPRXp.png)
 ![Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
-![Home Page](https://i.imgur.com/UQpBf3w.jpg)
 
 In addition, the categories that users can tag their images with will be relevant to a users' profile. Users are able to sort their profile through those categories as a way to view different 'real' aspects of a users life, including categories such as family, studying, or working. 
 
