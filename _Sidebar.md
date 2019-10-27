@@ -24,7 +24,7 @@
 
 ### Research
 
-Domain Research
+[Domain Research](https://github.com/deco3500-2019/socialmediarenegades/wiki/Domain-Research)
 
 [Diary Study](https://github.com/deco3500-2019/socialmediarenegades/wiki/Diary-Study)
 
