@@ -15,12 +15,15 @@ The final product is a mobile application that is similar to other existing plat
 * Designed & Produced the Poster
 * Design ideas for the application
 * Documentation
+
 **Oscar Dunstan**
 * JavaScript Programming
 * Documentation
 * Weekly Checkins
+
 **Piyumi Pathirana**
 * Figma Design
 * Documentation
+
 **Ben Williams**
 * JavaScript programming
