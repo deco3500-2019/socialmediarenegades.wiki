@@ -9,6 +9,52 @@ At the start of the semester, all our team members were interested in the theme 
 
 The final product is a mobile application that is similar to other existing platforms like Instagram and Facebook. It was extremely important to the team that while it was really important to achieve this positive environment, the social element of interaction needed to remain a key priority to ensure that people would actually use it. 
 
+# Process
+
+Through previous learnings, the team knew that we wanted to utilise an iterative design process. This would essentially require the team to create some material, whether that be research, user testing or concept designs and then review that material. Upon review, the team will note ways to improve the concept and expand on ideas further. 
+
+## Brainstorming/Pivot:
+After the first stand up the group received vital feedback about our domain and how we could potentially pivot the project. Initial concepts that revolved around depression and social media were transformed into a reformed social media that will aim to try and reform users posting habits into more sustainable positive content.  The team was still struggling to grasp the full scope of the concept, so we brainstormed all ideas onto a whiteboard. This was a vital step that provided the platform for all future iterations
+ 
+![Brainstorm](https://i.imgur.com/UKG9nrs.jpg)
+
+## Workflow:
+After refining our ideas with the base concept for the social media the team wanted to make a basic workflow of our interaction. This was also done as a brainstorming session that allowed each team member to voice their opinion and eliminate any lingering confusion between the group. 
+
+![WorkFlow](https://i.imgur.com/XCA9mkI.jpg)
+
+## Design Inspiration
+Basic research was done on reviewing current market examples of social media redesigns. Observing and reviewing these was a great way for the team to observe current UX standards for social media.
+![Inspo](https://i.imgur.com/QJ9yD3B.jpg) 
+
+## Lowfedelity Wireframes 
+
+![Low Fedelity](https://i.imgur.com/TszRCA1.jpg)
+
+## Diary Study
+
+## Initial UI
+![Initial UI](https://i.imgur.com/r91wDwX.png)
+
+## Adding Branding
+![Branding](https://i.imgur.com/nNiTk9K.png)
+
+## UI Iteration
+![UI Iteration](https://i.imgur.com/7wSPyjx.png)
+![UI Iteration](https://i.imgur.com/UQpBf3w.jpg)
+
+## User Testing
+
+## Server Functionality 
+![Server](https://i.imgur.com/9aJGfjv.jpg)
+
+## Further User Testing
+
+## Figma Version Control
+The team used Figma to co-create the prototype. The teamwork feature on Figma allowed the team to all work on our designs as one team and see what each other was working on. We developed a basic version control scheme that allowed us to visualise progression and iteration. Our flow for each page would progress off to the right as we designed them. We kept each page in a group to make it easier to see the current version of that page.  
+  
+![Version](https://i.imgur.com/JYNbnTW.jpg)
+
 
 # 2.0 Contributions
 
@@ -34,7 +80,7 @@ The final product is a mobile application that is similar to other existing plat
 * User testing
 
 **Ben Williams**
-* Setting up Zone
+* Zone setup
 * JavaScript programming
 * Figma Prototyping
 * Proposal Documentation
