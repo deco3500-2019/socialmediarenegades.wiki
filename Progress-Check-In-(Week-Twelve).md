@@ -1,3 +1,15 @@
+This week the team focused on making changes to the medium fidelity prototype based on feedback provided during user testing. 
+
+### Emoji Removal
+The initial design included Emoji's or reaction on the bottom of each post. This would be a quick reaction that people could use to express how they felt about a post. This is a vital part of the app but in its current state, it made the news feed overly complicated and put too many icons on the screen. 
+
+![Initial Post Design](https://i.imgur.com/bCjJfAc.png)
+
+We decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner.
+
+![Updated Icons](https://i.imgur.com/uOkPRXp.png)
+![Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
+
 ### Further Page Creation
 
 Our quest for a full end to end experience is getting closer to the end. The team has continued to create new pages to finish off our prototype. In a bid to create a polished experience for our users the team has been thinking of all the different states that a page can be in post user interaction. This means accounting for what stage in the prototype the user it up to, login features, settings, help, app info, ':active' / ':hover' states for our buttons and category selection. We want this prototype to feel like a real app, therefore, these elements are essential.  
