@@ -22,7 +22,7 @@ Conference Poster
 
 Progress Check In (Week 13)
 
-### Reserach
+### Research
 
 Domain Research
 
