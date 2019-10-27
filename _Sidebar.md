@@ -1,6 +1,6 @@
 ### Design Overview
 
-Conference Poster
+[Conference Poster](https://github.com/deco3500-2019/socialmediarenegades/wiki/Conference-Poster)
 
 [Design Process Overview](https://github.com/deco3500-2019/socialmediarenegades/wiki/Design-Process-Overview)
 
