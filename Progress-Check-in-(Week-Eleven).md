@@ -34,7 +34,7 @@ Once we'd created the basic elements for design the team could delve into creati
 ![Uploading a photo - Selecting a category](https://i.imgur.com/6y6xBdC.jpg)
 
 ## User Testing
-
+Initial user testing was completed for the medium fidelity prototype. Users were asked to 
 
 
 
