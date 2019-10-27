@@ -1,4 +1,4 @@
-The team has continued to develop our medium-fidelity prototype. The design is really starting to take shape, the initial workflows are being taken into consideration as we build-out each page. Initial user testing was done with a medium-fidelity prototype. 
+The team has continued to develop our medium-fidelity prototype. The design is really starting to take shape, the initial workflows are being taken into consideration as we build-out each page. Initial user testing was also done with the medium-fidelity prototype that was created. 
 
 ### Further Colour Iteration
 After some initial design thought the team decided that we would pivot our colour scheme. The orange gradient that we had originally decided upon in the previous week felt a little too warm, a switch to a light blue gradient had the vibrancy and positivity we're chasing.
@@ -21,12 +21,20 @@ Once we'd created the basic elements for design the team could delve into creati
 ![Uploading text](https://i.imgur.com/HwV8gMq.jpg)
 ![Uploading a photo - Selecting a category](https://i.imgur.com/6y6xBdC.jpg)
 
-### User Testing
+### Medium-Fidelity User Testing
 Initial user testing was completed for the medium fidelity prototype. Users were asked to walk through the following steps:
-1. 
-2. 
-3. 
-4.  
+1. Log in to application
+2. Upload image
+3. Select 'Friends' and 'Holiday' category
+4. Choose 'Calm' feeling
+5. Upload image
+6. Navigate to profile 
+7. Navigate to home screen
+8. View ratings of image that you posted
+
+Based on these results, it was found that users overall enjoyed the experience and the concept of the app. Users predominantly found it easy to navigate through however a few suggestions were made. These include the design aspect of the icons/emojis, which are quite bold and stand out amongst the rest of the app. Additionally some users expressed that there are a lot of icons present on the screen. Some recommendations that were made include users being able to provide anonymous responses back to the poster in case of negative comments. Users found that tagging images into categories was a fun idea however pointed out that it seemed useless given there was no real need for it in the current prototype. 
+
+Based on this user feedback provided, the team aims to implement these suggestions into the high fidelity prototype to enhance the user experience and overall application. 
 
 
 
