@@ -1,11 +1,11 @@
-This week the team focused on making changes to the medium fidelity prototype based on feedback provided during user testing. 
+This week the team focused on making changes to the medium fidelity prototype based on feedback provided during user testing. Additionally, the team continued to develop the prototype, as well as focus on the inclusion of an area of functionality within the app. 
 
 ### Emoji Removal
-The initial design included Emoji's or reaction on the bottom of each post. This would be a quick reaction that people could use to express how they felt about a post. This is a vital part of the app but in its current state, it made the news feed overly complicated and put too many icons on the screen. 
+The initial design included Emoji's or reaction on the bottom of each post. This would be a quick reaction that people could use to express how they felt about a post. This is a vital part of the app, however during user testing, users commented on how bold the icons were and expressed that they found there was a numerous amount of options present on the screen. 
 
 ![Initial Post Design](https://i.imgur.com/bCjJfAc.png)
 
-We decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner.
+Given this feedback, we decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner.
 
 ![Updated Icons](https://i.imgur.com/uOkPRXp.png)
 ![Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
