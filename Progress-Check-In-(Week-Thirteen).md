@@ -3,13 +3,18 @@ This week the team completed the high-fidelity prototype to present within class
 ### Feedback Implementation 
 The following ideas have been suggested which will be addressed in the final prototype:
 
-_Problem A:_ Application is intended to show the real world, however images do not depict this and contradict this concept.
+_Problem A:_ On the Weekly Post Review is an overall 'positive' percentage, which can be confusing. Also the word positive is a very vague word that has different meanings for everyone. 
 
-_Solution A:_ Change images to not be as stylised and present more normal things such as selfies and rough images. 
+_Solution A:_ Remove the positive rating on the Weekly Post Review. 
 
-_Problem B:_ On the Weekly Post Review is an overall 'positive' percentage, which can be confusing. Also the word positive is a very vague word that has different meanings for everyone. 
+**Before (left) vs After (right):**
 
-_Solution B:_ Remove the positive rating on the Weekly Post Review. 
+![Weekly Post Review 1](https://user-images.githubusercontent.com/30398153/67643364-61892580-f962-11e9-94d8-acec6e181241.png)
+![Weekly Post Review 2](https://user-images.githubusercontent.com/30398153/67643432-3eab4100-f963-11e9-9e0b-ad8318852336.png)
+
+_Problem B:_ Application is intended to show the real world, however images do not depict this and contradict this concept.
+
+_Solution B:_ Change images to not be as stylised and present more normal things such as selfies and rough images. 
 
 ### Future Recommendations
 Overall, the Social Media Renegades have truly enjoyed developing an app that attempts to reduce the stigma of using social media in a negative light. However, having tackled quite a broad and difficult topic within a short period of time, there are still many aspects within the application that could be handled differently and could be included.
