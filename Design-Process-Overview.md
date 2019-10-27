@@ -16,17 +16,24 @@ The final product is a mobile application that is similar to other existing plat
 * Design ideas for the application
 * Documentation
 * Proposal Documentation
+* User testing
 
 **Oscar Dunstan**
+* Figma Design
 * JavaScript Programming
 * Documentation
 * Weekly Checkins
+* User testing
+
+
 
 **Piyumi Pathirana**
 * Figma Design
 * Documentation
+* User testing
 
 **Ben Williams**
 * JavaScript programming
 * Figma Prototyping
 * Proposal Documentation
+* User testing
