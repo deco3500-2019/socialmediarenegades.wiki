@@ -5,10 +5,13 @@ The initial design included Emoji's or reaction on the bottom of each post. This
 
 ![Initial Post Design](https://i.imgur.com/bCjJfAc.png)
 
-Given this feedback, we decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner.
+Given this feedback, we decided to transition toward a 'Facebook' model, where the emojis are hidden behind a button. The emojis were also given the same blue gradient as our background so they don't contrast as much to the rest of the scene. By hiding the Emojis behind the button the homepage appears a lot cleaner. A feedback section was added as a way for users to provide anonymous comments to another user, should they post a post construed as negative. 
 
 ![Updated Icons](https://i.imgur.com/uOkPRXp.png)
 ![Updated Icons - Active](https://i.imgur.com/eH2tpXS.png)
+![Home Page](https://i.imgur.com/UQpBf3w.jpg)
+
+In addition, the categories that users can tag their images with will be relevant to a users' profile. Users are able to sort their profile through those categories as a way to view different 'real' aspects of a users life, including categories such as family, studying, or working. 
 
 ### Further Page Creation
 
