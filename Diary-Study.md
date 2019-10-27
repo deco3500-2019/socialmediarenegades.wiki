@@ -3,7 +3,8 @@ The group recognised early on that our domain was fairly subjective and that we'
 The best way for us to do this would be to conduct a diary study. A diary study would provide us with a vital observation on how our users interact and perceive their social media content. We hope to gain an insight into what our users feel are the negative and positive aspects of social media, this will hopefully allow us to more accurately define positive/negative content on social media. 
 
 ## Method
-
+Each group member will sit down with a minimum of three testers. Each tester will ask a list of questions that will prompt the user to browse their favourite social media. The group member will note all responses and any notable observations during the testing session.
+   
 ## Results
 ### Research Findings
 
