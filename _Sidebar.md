@@ -20,7 +20,7 @@ Conference Poster
 
 [Progress Check In (Week 12)](https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-In-(Week-Twelve))
 
-Progress Check In (Week 13)
+[Progress Check In (Week 13)](https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-In-(Week-Thirteen))
 
 ### Research
 
