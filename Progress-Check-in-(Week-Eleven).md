@@ -15,7 +15,6 @@ Although not necessary for this project we decided to give the app a brand. When
 Once we'd created the basic elements for design the team could delve into creating all of the pages we'd need to test the prototype. This was quite a lengthy exercise due to the sheer quantity of pages needed. In addition to designing every page, the team also had to design the multiple states to each page. By doing this we knew we'd create a high-quality prototype that would be a better representation of the final product. 
 ### Pages in their static states
 ![Uploading a photo](https://i.imgur.com/5R9bPJK.jpg)
-![Home Page](https://i.imgur.com/UQpBf3w.jpg)
 ![Profile](https://i.imgur.com/7klwqPh.jpg)
 ![Post Review](https://i.imgur.com/AqaqsRE.jpg)
 
