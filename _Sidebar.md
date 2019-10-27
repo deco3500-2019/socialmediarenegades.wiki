@@ -26,7 +26,7 @@ Conference Poster
 
 Domain Research
 
-Diary Study
+[Diary Study](https://github.com/deco3500-2019/socialmediarenegades/wiki/Diary-Study)
 
 User Testing
 
