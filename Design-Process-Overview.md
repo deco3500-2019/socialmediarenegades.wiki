@@ -6,6 +6,8 @@
 
 At the start of the semester all our team members were interested in the theme of social media and what kind of impact it has on its user's mental health. Initially the team was a bit confused and had a few different ideas on how we might address this problem space. One idea consisted of creating a game that informed people about what was happening online and how they could reach out if they needed help or someone to talk to. We decided against this because the research that was gathered indicated, especially with respect to Facebook and Instagram both trying to reduce the competitive environment of their application, there seemed to be an opportunity in creating a platform that encouraged positivity and being "down to Earth". From this idea, the vision and development of the application, Proton, occurred. 
 
+The final product is a mobile application that is similar to other existing platforms like Instagram and Facebook. It was extremely important to the team that while it was really important to achieve this positive environment, the social element of interaction needed to remain a key priority to ensure that people would actually use it. 
+
 
 # 2.0 Contributions
 
