@@ -33,6 +33,7 @@ The final product is a mobile application that is similar to other existing plat
 * User testing
 
 **Ben Williams**
+* Setting up Zone
 * JavaScript programming
 * Figma Prototyping
 * Proposal Documentation
