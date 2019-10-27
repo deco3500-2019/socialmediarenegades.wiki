@@ -11,10 +11,12 @@ The final product is a mobile application that is similar to other existing plat
 
 # 2.0 Contributions
 
-Alistair Harris
+**Alistair Harris**
+* Designed & Produced the Poster
+* Design ideas for the application
+* 
+**Oscar Dunstan**
 
-Oscar Dunstan
+**Piyumi Pathirana**
 
-Piyumi Pathirana
-
-Ben Williams
+**Ben Williams**
