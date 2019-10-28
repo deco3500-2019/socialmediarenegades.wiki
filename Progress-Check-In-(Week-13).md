@@ -26,4 +26,4 @@ Overall, the Social Media Renegades have truly enjoyed developing an app that at
 
 The biggest aspect that the team would ideally want to look at is further research into what is construed as 'negative' and 'positive'. As many people have varying definitions of these words, it is difficult to define these terms and create an app that aims to remove 'negative' posts and promote 'positive' posts. Should the app be continued, the team would try to eliminate the use of promoting these words and use varying words that have less broad definitions. 
 
-Another suggestion would be to limit people from retaking photos, so that users are posting their real and raw life.
+Another interesting aspect to look into  would be to limit people from retaking photos. This would further enforce trying to use this social media as a means to post their real and raw life.
