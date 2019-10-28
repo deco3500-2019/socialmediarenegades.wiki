@@ -9,6 +9,8 @@ At the start of the semester, all our team members were interested in the theme 
 
 The final product is a mobile application that is similar to other existing platforms like Instagram and Facebook. It was extremely important to the team that while it was really important to achieve this positive environment, the social element of interaction needed to remain a key priority to ensure that people would actually use it. 
 
+In the exhibition session where the team presented the app to other teams and the tutors it was revealed that there was still some space to more deeply explore the use of the word positive. It is much complex than originally thought because every person has a different definition of what would make a post ‘positive’. In the user testing we did test how posts made people feel but then generalized whether we thought that was a positive or negative response. For example, if they said the post made them feel “crazy”, you can’t really categorize that into positive or negative because it has the potential to be either. In the next iteration of the app there would need to be more specific feedback so possibly leaving it as “crazy” on the feedback screen would be more beneficial than ultimately categorizing that response as positive or negative. 
+
 # Process
 
 Through previous learnings, the team knew that we wanted to utilise an iterative design process. This would essentially require the team to create some material, whether that be research, user testing or concept designs and then review that material. Upon review, the team will note ways to improve the concept and expand on ideas further. 
