@@ -8,3 +8,5 @@ Initial user testing was completed for the medium fidelity prototype. Users were
 6. Navigate to profile 
 7. Navigate to home screen
 8. View ratings of image that you posted
+
+Once completed, users were asked to
