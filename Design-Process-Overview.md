@@ -30,7 +30,7 @@ After refining our ideas with the base concept for the social media the team wan
 ![WorkFlow](https://i.imgur.com/XCA9mkI.jpg)
 
 ## Design Inspiration
-Basic research was done on reviewing current market examples of social media redesigns. Observing and reviewing these was a great way for the team to observe current UX standards for social media.
+Basic research was done on reviewing current market examples of social media redesigns. Observing and reviewing these was a great way for the team to observe current UX standards for social media. There are a few images of current social media platforms that have been redesigned which was extremely beneficial because we could start to see the key similarities and areas which could be changed or needed to remain the same.
 ![Inspo](https://i.imgur.com/QJ9yD3B.jpg) 
 
 ## Lowfedelity Wireframes 
