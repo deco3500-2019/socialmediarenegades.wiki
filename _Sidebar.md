@@ -16,7 +16,7 @@
 
 [Progress Check In (Week 10)](https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-In-(Week-10))
 
-[Progress Check In (Week 11)]https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-in-(Week-11)) 
+[Progress Check In (Week 11)](https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-in-(Week-11)) 
 
 [Progress Check In (Week 12)](https://github.com/deco3500-2019/socialmediarenegades/wiki/Progress-Check-In-(Week-12))
 
