@@ -32,9 +32,8 @@ Initial user testing was completed for the medium fidelity prototype. Users were
 7. Navigate to home screen
 8. View ratings of image that you posted
 
-Based on these results, it was found that users overall enjoyed the experience and the concept of the app. Users predominantly found it easy to navigate through however a few suggestions were made. These include the design aspect of the icons/emojis, which are quite bold and stand out amongst the rest of the app. Additionally some users expressed that there are a lot of icons present on the screen. Some recommendations that were made include users being able to provide anonymous responses back to the poster in case of negative comments. Users found that tagging images into categories was a fun idea however pointed out that it seemed useless given there was no real need for it in the current prototype. 
+Upon the completion of the user testing, users participated in a SUS questionnaire. As 83% of respondents provided information stating that the usability performance was excellent, the team was satisfied with the progress that had been made. However as not all 100% of participants scored over 68, there is still plenty of room for improvement and further changes to be made. 
+
+From these results the users were asked about their thoughts of the application. It was found that users overall enjoyed the experience and the concept of the app. They predominantly found it easy to navigate through however a few suggestions were made. These include the design aspect of the icons/emojis, which are quite bold and stand out amongst the rest of the app. Additionally some users expressed that there are a lot of icons present on the screen. Some recommendations that were made include users being able to provide anonymous responses back to the poster in case of negative comments. Users found that tagging images into categories was a fun idea however pointed out that it seemed useless given there was no real need for it in the current prototype. 
 
 From the user feedback provided, the team aims to implement these suggestions into the high fidelity prototype to enhance the user experience and overall application. 
-
-
-
