@@ -23,6 +23,7 @@ Once completed, users were asked to complete a SUS evaluation, scoring the follo
 | 8. I found the system very cumbersome to use. | 1 | 1 | 1 | 1 | 2 | 1 |
 | 9. I felt very confident using the system. | 5 | 4 | 4 | 4 | 3 | 5 |
 | 10. I needed to learn a lot of things before I could get going with this system. | 1 | 1 | 1 | 1 | 2 | 1 |
+| Score | 97.5 | 82.5 | 82.5 | 92.5 | 60 | 95 | 
 
 
 
